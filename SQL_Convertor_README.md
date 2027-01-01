@@ -16,8 +16,8 @@ Never skip the router. Never convert a manual_review object.
 ```
 
 ## Skills
-- [Router skill](!https://github.com/ZosBHAI/chatgpt_materials/blob/main/router-SKILL.md)
-- [SQL query convertor](!https://github.com/ZosBHAI/chatgpt_materials/blob/main/fabricConvertor-SKILL.md)
+- [Router skill](https://github.com/ZosBHAI/chatgpt_materials/blob/main/router-SKILL.md)
+- [SQL query convertor](https://github.com/ZosBHAI/chatgpt_materials/blob/main/fabricConvertor-SKILL.md)
 
 
 
